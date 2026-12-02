@@ -1,0 +1,83 @@
+[
+  {
+    "vendor_code": "GR-001",
+    "title": "Илиада",
+    "author": "Гомер",
+    "original": "древнегреческий",
+    "description": "Эпическая поэма о гневе Ахилла в последний год Троянской войны",
+    "price": 890,
+    "img": "./images/iliad.jpg"
+  },
+  {
+    "vendor_code": "GR-002",
+    "title": "Одиссея",
+    "author": "Гомер",
+    "original": "древнегреческий",
+    "description": "Десять лет странствий Одиссея на пути домой, на Итаку",
+    "price": 890,
+    "img": "./images/odyssey.jpg"
+  },
+  {
+    "vendor_code": "GR-003",
+    "title": "Орестея",
+    "author": "Эсхил",
+    "original": "древнегреческий",
+    "description": "Единственная сохранившаяся целиком трилогия античной трагедии",
+    "price": 790,
+    "img": "./images/oresteia.jpg"
+  },
+  {
+    "vendor_code": "GR-004",
+    "title": "Царь Эдип",
+    "author": "Софокл",
+    "original": "древнегреческий",
+    "description": "Трагедия о царе, который ищет виновника беды и находит его в себе",
+    "price": 690,
+    "img": "./images/oedipus.jpg"
+  },
+  {
+    "vendor_code": "GR-005",
+    "title": "Лягушки",
+    "author": "Аристофан",
+    "original": "древнегреческий",
+    "description": "Комедия о путешествии бога Диониса в Аид за лучшим поэтом",
+    "price": 590,
+    "img": "./images/frogs.jpg"
+  },
+  {
+    "vendor_code": "GR-006",
+    "title": "Пир",
+    "author": "Платон",
+    "original": "древнегреческий",
+    "description": "Диалог, в котором участники застолья по очереди произносят речи о любви",
+    "price": 990,
+    "img": "./images/symposium.jpg"
+  },
+  {
+    "vendor_code": "LT-001",
+    "title": "Энеида",
+    "author": "Вергилий",
+    "original": "латинский",
+    "description": "Римский эпос о странствиях Энея и основании будущего Рима",
+    "price": 890,
+    "img": "./images/aeneid.jpg"
+  },
+  {
+    "vendor_code": "LT-002",
+    "title": "Метаморфозы",
+    "author": "Овидий",
+    "original": "латинский",
+    "description": "Поэма о превращениях: от сотворения мира до эпохи самого автора",
+    "price": 790,
+    "img": "./images/metamorphoses.jpg"
+  },
+  {
+    "vendor_code": "LT-003",
+    "title": "Оды",
+    "author": "Гораций",
+    "original": "латинский",
+    "description": "Лирические стихи о дружбе, быстротечности жизни и поэтическом ремесле",
+    "price": 690,
+    "img": "./images/odes.jpg"
+  }
+]
